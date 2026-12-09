@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#12324a"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-opacity=".35"/></filter></defs>
+<rect width="1200" height="700" fill="url(#bg)"/>
+<g stroke="#36d6a0" stroke-width="4" fill="none" opacity=".85">
+<path d="M600 350L250 170M600 350L950 170M600 350L250 530M600 350L950 530"/>
+</g>
+<g filter="url(#s)">
+<rect x="470" y="250" width="260" height="200" rx="22" fill="#102b40" stroke="#36d6a0" stroke-width="4"/>
+<rect x="515" y="295" width="170" height="34" rx="7" fill="#07111f" stroke="#5ca8ff" stroke-width="2"/>
+<rect x="515" y="345" width="170" height="34" rx="7" fill="#07111f" stroke="#5ca8ff" stroke-width="2"/>
+<text x="600" y="420" fill="#fff" font-family="Arial,sans-serif" font-size="25" text-anchor="middle" font-weight="700">NETWORK CORE</text>
+</g>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#fff">
+<g filter="url(#s)"><rect x="145" y="105" width="210" height="120" rx="18" fill="#0c1929" stroke="#5ca8ff" stroke-width="3"/><text x="250" y="155" font-size="24" font-weight="700">FIREWALL</text><text x="250" y="190" font-size="17" fill="#9cafc3">pfSense / VPN</text></g>
+<g filter="url(#s)"><rect x="845" y="105" width="210" height="120" rx="18" fill="#0c1929" stroke="#5ca8ff" stroke-width="3"/><text x="950" y="155" font-size="24" font-weight="700">SWITCHING</text><text x="950" y="190" font-size="17" fill="#9cafc3">VLAN / LAN / WAN</text></g>
+<g filter="url(#s)"><rect x="145" y="475" width="210" height="120" rx="18" fill="#0c1929" stroke="#36d6a0" stroke-width="3"/><text x="250" y="525" font-size="24" font-weight="700">ENDPOINTS</text><text x="250" y="560" font-size="17" fill="#9cafc3">Users / Laptops</text></g>
+<g filter="url(#s)"><rect x="845" y="475" width="210" height="120" rx="18" fill="#0c1929" stroke="#36d6a0" stroke-width="3"/><text x="950" y="525" font-size="24" font-weight="700">CLOUD</text><text x="950" y="560" font-size="17" fill="#9cafc3">Microsoft 365</text></g>
+<text x="600" y="70" font-size="34" font-weight="700">NETWORK &amp; ENDPOINT INFRASTRUCTURE</text>
+</g></svg>
