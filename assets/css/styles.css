@@ -53,3 +53,9 @@
   .brand-logo img{width:215px;height:62px}
   .footer-logo img{width:230px;height:65px}
 }
+/* Mobile navigation reliability */
+@media(max-width:900px){
+  .header{z-index:9999}
+  .nav-toggle{display:block !important;position:relative;z-index:10001;flex:0 0 auto}
+  .nav-menu{z-index:10000;max-height:calc(100vh - 84px);overflow-y:auto}
+}
