@@ -30,3 +30,12 @@
   .contact-links{flex-direction:column;gap:10px}
   .solution-list>div{grid-template-columns:35px 1fr}
 }
+
+.brand-logo{display:flex;align-items:center;gap:10px}
+.brand-logo img{width:54px;height:34px;object-fit:contain;display:block}
+.brand-logo .brand-text{display:block}
+.footer-logo img{width:72px;height:42px}
+@media(max-width:600px){
+  .brand-logo img{width:48px;height:30px}
+  .brand-logo{gap:7px}
+}
