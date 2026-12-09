@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2172 724" role="img" aria-labelledby="title desc">
+<title id="title">NexCore IT Solutions</title>
+<desc id="desc">NexCore IT Solutions corporate technology logo</desc>
+<defs>
+  <linearGradient id="blue" x1="0" y1="1" x2="1" y2="0">
+    <stop offset="0" stop-color="#0645b8"/>
+    <stop offset="0.55" stop-color="#087ee8"/>
+    <stop offset="1" stop-color="#12c7ef"/>
+  </linearGradient>
+</defs>
+<g transform="translate(25 65)">
+  <path d="M75 360 L205 210 L345 345 L345 95 L455 95 L455 505 L345 505 L205 370 L75 505 Z" fill="#062a70"/>
+  <path d="M75 360 L205 210 L345 345 L345 270 L205 145 L75 270 Z" fill="url(#blue)"/>
+  <path d="M15 460 C95 570 250 520 395 405 C505 318 600 205 575 105 C555 28 465 55 360 110 C475 45 585 30 610 105 C650 225 500 375 385 455 C240 555 70 615 15 505 C-5 465 0 430 35 390 C22 420 10 445 15 460 Z" fill="url(#blue)"/>
+  <g fill="#078ee8">
+    <rect x="525" y="10" width="42" height="42" rx="2"/>
+    <rect x="580" y="55" width="42" height="42" rx="2"/>
+    <rect x="505" y="72" width="42" height="42" rx="2"/>
+    <rect x="560" y="105" width="42" height="42" rx="2"/>
+  </g>
+  <rect x="560" y="72" width="42" height="42" rx="2" fill="#454b54"/>
+</g>
+<text x="650" y="390" font-family="Arial, Helvetica, sans-serif" font-size="245" font-weight="800" letter-spacing="-12">
+  <tspan fill="#062052">Nex</tspan><tspan fill="url(#blue)">Core</tspan>
+</text>
+<g fill="#c7ced8">
+  <rect x="640" y="492" width="205" height="7" rx="3"/>
+  <rect x="1840" y="492" width="205" height="7" rx="3"/>
+</g>
+<text x="1335" y="545" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="700" letter-spacing="23" fill="#c7ced8">IT SOLUTIONS</text>
+</svg>
