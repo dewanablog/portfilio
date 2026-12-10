@@ -1,11 +1,17 @@
-# Portfolio Responsive Complete
-### Portfolio Responsive Complete
+# Afsar Ali — IT Infrastructure, Network & Cloud
 
-- Responsive Personal Portfolio Website HTML CSS & JavaScript.
-- Contains animations when scrolling.
-- Smooth scrolling in each section.
-- Developed first with the Mobile First methodology, then for desktop.
-- Compatible with all mobile devices and with a beautiful and pleasant user interface.
+Professional portfolio for Afsar Ali, an IT Manager and IT Infrastructure professional specializing in networking, security, Microsoft 365, cloud, virtualization and remote IT support.
 
+## Core Skills
+- Network Infrastructure: LAN/WAN, VLANs, routing, switching, DHCP, DNS, Wi-Fi
+- Network Security: pfSense, firewalls, VPNs, segmentation and multi-WAN
+- Microsoft: Microsoft 365, Entra ID, Intune, Active Directory and Group Policy
+- Virtualization: VMware ESXi/vSphere and Windows/Linux systems
+- IT Support: Remote troubleshooting, endpoints, laptops and user support
+- Cloud: Azure fundamentals and cloud infrastructure support
 
+## Portfolio
+Live portfolio: https://dewanablog.github.io/portfilio/
 
+Professional profile: Afsar Ali
+Brand: NexCore IT Solutions
